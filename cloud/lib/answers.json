@@ -1,0 +1,99 @@
+{
+  "keys": [
+    {
+      "pre": "2 high",
+      "post": "2 high",
+      "key": "Safety pair",
+      "cue": "Middle open",
+      "branch": "Bend",
+      "window": "Mike carries",
+      "action": "Check down"
+    },
+    {
+      "pre": "2 high",
+      "post": "2 high",
+      "key": "Safety pair",
+      "cue": "Middle open",
+      "branch": "Bend",
+      "window": "Mike sits",
+      "action": "Target WR"
+    },
+    {
+      "pre": "2 high",
+      "post": "1 high",
+      "key": "Safety pair",
+      "cue": "Post closes",
+      "branch": "Stay vertical",
+      "window": "Apex carries",
+      "action": "Work next"
+    }
+  ],
+  "fields": {
+    "pre": [
+      "Pre-snap shell",
+      "0 high",
+      "1 high",
+      "2 high",
+      "3+ high"
+    ],
+    "post": [
+      "At decision",
+      "0 high",
+      "1 high",
+      "2 high",
+      "3+ high"
+    ],
+    "key": [
+      "Route key",
+      "Safety pair",
+      "Field safety",
+      "Boundary safety",
+      "Apex",
+      "Corner",
+      "Mike",
+      "Other"
+    ],
+    "cue": [
+      "Key reaction",
+      "Middle open",
+      "Post closes",
+      "Caps stem",
+      "Widens",
+      "Carries",
+      "Sits inside",
+      "Sits outside",
+      "Passes off",
+      "Other"
+    ],
+    "branch": [
+      "WR branch",
+      "Bend",
+      "Stay vertical",
+      "Settle",
+      "Break in",
+      "Break out",
+      "Stop",
+      "Other"
+    ],
+    "window": [
+      "QB window",
+      "Mike carries",
+      "Mike sits",
+      "Apex carries",
+      "Corner squats",
+      "Safety caps",
+      "Clear lane",
+      "Pressure",
+      "Other"
+    ],
+    "action": [
+      "QB decision",
+      "Target WR",
+      "Work next",
+      "Check down",
+      "Hot answer",
+      "Reset / escape",
+      "Other"
+    ]
+  }
+}
